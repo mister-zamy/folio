@@ -9,6 +9,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "deploy": "npm run build && wrangler pages deploy dist/ --branch main",
     "astro": "astro"
   },
   "dependencies": {
@@ -19,5 +20,8 @@
   "overrides": {
     "@tailwindcss/node": "4.0.0",
     "@tailwindcss/oxide": "4.0.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.98.0"
   }
 }
